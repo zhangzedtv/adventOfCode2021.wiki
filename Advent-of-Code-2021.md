@@ -2,7 +2,7 @@ Welcome to the adventOfCode2021 wiki!
 I am writing the code using Typescript. 
 You could simply run the code in playground : https://www.typescriptlang.org/play#code/Q
 
---- Day 1: Sonar Sweep ---
+# --- Day 1: Sonar Sweep ---
 
 You're minding your own business on a ship at sea when the overboard alarm goes off! You rush to see if you can help. Apparently, one of the Elves tripped and accidentally sent the sleigh keys flying into the ocean!
 
@@ -49,7 +49,8 @@ In this example, there are 7 measurements that are larger than the previous meas
 How many measurements are larger than the previous measurement?
 
 Your puzzle answer was 1316.
---- Part Two ---
+
+ --- Part Two ---
 
 Considering every single measurement isn't as useful as you expected: there's just too much noise in the data.
 
@@ -89,6 +90,8 @@ Your puzzle answer was 1344.
 
 Both parts of this puzzle are complete! They provide two gold stars: **
 
+## Day1 -- Code
+
 ```
 let inputArr = inputStr.split('\n').map(el => parseInt(el));
 let result = 0;
@@ -117,7 +120,7 @@ console.log(firstQuestion(inputArr));
 console.log(secondQuestion(inputArr));
 ```
 
---- Day 2: Dive! ---
+# --- Day 2: Dive! ---
 
 Now, you need to figure out how to pilot this thing.
 
@@ -182,6 +185,8 @@ Now, the above example does something different:
 After following these new instructions, you would have a horizontal position of 15 and a depth of 60. (Multiplying these produces 900.)
 
 Using this new interpretation of the commands, calculate the horizontal position and depth you would have after following the planned course. What do you get if you multiply your final horizontal position by your final depth?
+
+## Day2 -- Code
 
 ```
 type ob = {
