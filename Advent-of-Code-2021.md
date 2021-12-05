@@ -1,6 +1,5 @@
 Welcome to the adventOfCode2021 wiki!
-I am writing the code using Typescript. 
-You could simply run the code in playground : https://www.typescriptlang.org/play#code/Q
+I am writing the code using Javascript. 
 
 # --- Day 1: Sonar Sweep ---
 
